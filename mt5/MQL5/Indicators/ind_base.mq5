@@ -12,6 +12,11 @@
 //+------------------------------------------------------------------+
 int OnInit()
 {
+    datetime _diff = TimeLocal() - __DATETIME__;
+    int      _day_sec = 60*60*24;
+    if (_diff<_day_sec)
+        printf("[%s(%s)] is starting",__FILE__,TimeToString(__DATETIME__,TIME_MINUTES|TIME_DATE));
+
 //--- indicator buffers mapping
    
 //---
